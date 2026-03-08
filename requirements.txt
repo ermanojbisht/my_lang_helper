@@ -1,0 +1,4 @@
+deep-translator
+argostranslate
+fastapi
+uvicorn
